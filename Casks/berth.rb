@@ -6,25 +6,25 @@ cask "berth" do
     end
   end
 
-  version "0.13.0"
+  version "0.14.0"
 
   on_macos do
     on_arm do
-      sha256 "bc3ca075cce101f63045cc593c26da3d94354a31e527a5bf75c4612d7a320b97"
+      sha256 "908308c92a66f4deac85a4df633c0af3b6c4bf1459d95cc008e4dbfec98c2795"
       url "https://github.com/ar4mirez/berth/releases/download/v#{version}/berth_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d9df9fbbfc4fec3f13eb0a100b79a4486a7c674e855f9426163d68622887c3d7"
+      sha256 "5c3aead33b6cf32704e489cccb716debd89dab17fd01a960b62c9180a8844d6e"
       url "https://github.com/ar4mirez/berth/releases/download/v#{version}/berth_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "522d1b369ec08b49dea4fefb635a630745cde42f5b94df5c1c3c9e60e6a99a4c"
+      sha256 "853f104c43d19d094b3deb5c8efac4ba87a3b69e22ec5c228266d42e03129c32"
       url "https://github.com/ar4mirez/berth/releases/download/v#{version}/berth_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "eb62b385a3b77bdaacd7845a93d485770f1d385be44c0cccbc20319ca428af3f"
+      sha256 "3f77a23b96b377ba473f5a7ea37c105ed525edeaa0507627e0ee05ffae997bc8"
       url "https://github.com/ar4mirez/berth/releases/download/v#{version}/berth_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -40,8 +40,8 @@ cask "berth" do
   binary "berth"
   manpage "man/berth.1"
   bash_completion "completions/berth.bash"
-  fish_completion "completions/berth.fish"
   zsh_completion "completions/_berth"
+  fish_completion "completions/berth.fish"
 
-  # No zap stanza required
+  zap :not_required
 end
