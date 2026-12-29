@@ -6,25 +6,25 @@ cask "berth" do
     end
   end
 
-  version "0.17.0"
+  version "0.18.0"
 
   on_macos do
     on_arm do
-      sha256 "bfe20282c92a5644bb8f0aff4a0dfde5c433f6826f97e4e79362da4431e0eb7c"
+      sha256 "156a4ba724f068f40eb7b2d6f1807c5a83cca2fadfd1198622e84ae16ec1c5a6"
       url "https://github.com/ar4mirez/berth/releases/download/v#{version}/berth_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "cf377c94290f7221dd2ea0b39b1c1028cad4775deafd8df4662207c637af6e12"
+      sha256 "dfad17dc0db9c9a344567e572b031b452e628fcfa0fdadf5036dcfd8c69d0dc4"
       url "https://github.com/ar4mirez/berth/releases/download/v#{version}/berth_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1be634d9fb883016fcd2d041eb6cc969acf1f291232f38a49893523c64b6d5c0"
+      sha256 "7d783610fda4ee4b2587f76a09874c14b6bf342e6d90af2e0d55fa1799b86b06"
       url "https://github.com/ar4mirez/berth/releases/download/v#{version}/berth_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a2a1d2e7d8e8c39e67306b4b851fa15731c3895b1dad2673c5f8a3a53b68b41f"
+      sha256 "4016ebc95a03eb717c4313bd79d9d6e693174271ae5dc7c9c68cf87d383ec3ab"
       url "https://github.com/ar4mirez/berth/releases/download/v#{version}/berth_#{version}_linux_amd64.tar.gz"
     end
   end
